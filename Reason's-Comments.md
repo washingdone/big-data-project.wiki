@@ -1,1 +1,1 @@
-This is a page for Reason's comments.
+I am working on "adhikari" folder in main. The folder contains Apache Beam project in java for page rank. As in team, I am working on Job2 mapper and or reducer.
